@@ -3,7 +3,7 @@
 Welcome to the official repository for the **Sunbeam Eye Hospital** website.
 
 ## About Us
-[Sunbeam Eye Hospital](https://sunbeameyehospital.piecs.org) is a leading comprehensive eye treatment center based in Sultanpur, Uttar Pradesh. We focus on cutting-edge laser treatments, surgical excellence, and delivering unparalleled medical attention to our patients. Sunbeam actively participates in the PM-JAY Ayushman Bharat Yojana to provide free surgical care.
+[Sunbeam Eye Hospital](https://sunbeameyehospital.piecs.org) - Direct Link: https://sunbeameyehospital.piecs.org is a leading comprehensive eye treatment center based in Sultanpur, Uttar Pradesh. We focus on cutting-edge laser treatments, surgical excellence, and delivering unparalleled medical attention to our patients. Sunbeam actively participates in the PM-JAY Ayushman Bharat Yojana to provide free surgical care.
 
 ## Features
 - **Responsive Design**: Custom-built adaptive layouts for both desktop and mobile devices.
@@ -69,4 +69,4 @@ This facility is part of a comprehensive network of premier eye care hospitals p
 **Our Network of Hospitals:**
 * 🏥 **[Ayodhya Phaco Center Eye Hospital](https://ayodhyaphacocenter.piecs.org)** - Ayodhya
 * 🏥 **[Sant Kabir Eye Hospital](https://santkabireyehospital.piecs.org)** - Basti
-* 🏥 **[Sunbeam Eye Hospital](https://sunbeameyehospital.piecs.org)** - Sultanpur
+* 🏥 **[Sunbeam Eye Hospital](https://sunbeameyehospital.piecs.org) - Direct Link: https://sunbeameyehospital.piecs.org** - Sultanpur
