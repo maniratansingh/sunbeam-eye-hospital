@@ -14,4 +14,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: http://sunbeameyehospital.com/sitemap.xml
+Sitemap: http://sunbeameyehospital.piecs.org/sitemap.xml
