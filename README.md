@@ -3,7 +3,7 @@
 Welcome to the official repository for the **Sunbeam Eye Hospital** website.
 
 ## About Us
-Sunbeam Eye Hospital is a certified premium eye care and cataract surgery clinic located in Sultanpur, Uttar Pradesh. We specialize in advanced eye diagnostics, laser treatments, and premium cataract surgeries. We proudly offer free surgeries under the PM-JAY Ayushman Bharat Yojana for eligible patients.
+Sunbeam Eye Hospital is a leading comprehensive eye treatment center based in Sultanpur, Uttar Pradesh. We focus on cutting-edge laser treatments, surgical excellence, and delivering unparalleled medical attention to our patients. Sunbeam actively participates in the PM-JAY Ayushman Bharat Yojana to provide free surgical care.
 
 ## Features
 - **Responsive Design**: Custom-built adaptive layouts for both desktop and mobile devices.
